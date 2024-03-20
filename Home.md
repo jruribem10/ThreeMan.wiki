@@ -19,3 +19,10 @@ El proyecto consiste en la creación de un e-commerce especializado en la venta 
    *  Productores de cerveza artesanal: Son los proveedores de los productos que se ofrecerán en la plataforma. Participarán en la selección y curación de productos, así como en la logística de distribución.
    * Equipo de desarrollo web: Serán responsables de diseñar, desarrollar y mantener la plataforma de e-commerce, asegurando una experiencia de usuario óptima y una seguridad robusta.
    * Clientes: Son los consumidores finales que utilizarán la plataforma para comprar cervezas artesanales de Antioquia.
+
+### Beneficios de la Propuesta:
+
+   * Acceso a una amplia variedad de cervezas artesanales de alta calidad producidas exclusivamente en Antioquia.
+   * Apoyo a la economía local y a los productores de cerveza artesanal en la región.
+   * Experiencia de compra conveniente y segura a través de una plataforma de e-commerce intuitiva y fácil de usar.
+   * Posibilidad de descubrir nuevas cervezas y productores locales, contribuyendo a la promoción y difusión de la cultura cervecera en Antioquia y más allá.
