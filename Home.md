@@ -31,3 +31,9 @@ El proyecto consiste en la creación de un e-commerce especializado en la venta 
 ***
 
 ## 3.	Diagrama de clases
+![Screenshot 2024-02-07 225857](https://github.com/jruribem10/ThreeMan/assets/73508381/47587052-8137-4aee-8fce-2fe054b90605)
+
+
+
+***
+## 4.	Diagrama de arquitectura
