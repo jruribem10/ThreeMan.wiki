@@ -26,3 +26,8 @@ El proyecto consiste en la creación de un e-commerce especializado en la venta 
    * Apoyo a la economía local y a los productores de cerveza artesanal en la región.
    * Experiencia de compra conveniente y segura a través de una plataforma de e-commerce intuitiva y fácil de usar.
    * Posibilidad de descubrir nuevas cervezas y productores locales, contribuyendo a la promoción y difusión de la cultura cervecera en Antioquia y más allá.
+
+
+***
+
+## 3.	Diagrama de clases
