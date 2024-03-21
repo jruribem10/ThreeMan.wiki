@@ -37,3 +37,7 @@ El proyecto consiste en la creación de un e-commerce especializado en la venta 
 
 ***
 ## 4.	Diagrama de arquitectura
+
+
+
+
