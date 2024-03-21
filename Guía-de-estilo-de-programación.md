@@ -1,1 +1,3 @@
 * **Programación orientada a objetos (OOP):** El código utiliza clases y objetos para modelar entidades del mundo real, como usuarios, productos y perfiles de usuario. Esto facilita la organización del código y la reutilización de funcionalidades a través de la encapsulación y la herencia.
+
+* **Programación declarativa**: En el código de modelos de Django, se define la estructura de los datos y las relaciones entre ellos declarativamente utilizando clases y metadatos, en lugar de escribir consultas de base de datos directamente.
