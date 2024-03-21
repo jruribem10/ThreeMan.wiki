@@ -1,6 +1,4 @@
-Reglas de programación
 
-Reglas de programación para el código proporcionado:
 
 * **Nombres significativos para variables y funciones**: Es importante nombrar las variables y funciones de manera significativa y descriptiva para facilitar la comprensión del código. Por ejemplo, en lugar de utilizar nombres genéricos como def update_info(request), podría ser más útil nombrar la función como def update_user_profile(request) para indicar claramente su propósito.
 
