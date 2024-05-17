@@ -18,3 +18,5 @@ Con el objetivo de facilitar la búsqueda y selección de productos, hemos imple
 
 ## Factura en formato PDF
 Después de completar sus compras y agregar los productos deseados al carrito, los usuarios avanzarán hacia la simulación de la pasarela de pagos. Una vez que se complete este proceso, el sistema generará automáticamente una factura detallada en formato PDF. Esta factura incluirá información completa sobre los productos adquiridos, como sus nombres, cantidades, precios unitarios y el total pagado. La factura en PDF se proporcionará al usuario como un documento descargable, lo que garantiza una experiencia transparente y profesional en cada transacción.
+
+![imagen](https://github.com/jruribem10/ThreeMan/assets/73508381/8d857ef7-ed97-4ad0-aeaa-bbf86d524f88)
